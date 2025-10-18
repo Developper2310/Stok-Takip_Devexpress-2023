@@ -1,0 +1,15 @@
+# Visual Studio / .NET Core
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+[Pp]ackages/
+*.nupkg
+
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# DevExpress
+.cr/

@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Application>
+  <Views Id="Views">
+    <DetailView Id="Marka_DetailView" DefaultFocusedItem="Ulke" />
+    <DetailView Id="Urunler_DetailView">
+      <Items Id="Items">
+        <PropertyEditor Id="Markasi" PropertyName="Markasi.Ulke" />
+      </Items>
+    </DetailView>
+  </Views>
+</Application>

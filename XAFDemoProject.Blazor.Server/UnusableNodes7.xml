@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Application>
+  <Views Id="Views">
+    <ListView Id="Ana_Depo_Magaza_Transferleri_StokKaydı_ListView">
+      <Columns Id="Columns">
+        <ColumnInfo Id="MagazaUrunKey" Index="-1" />
+        <ColumnInfo Id="MagazaAdı" Index="0" />
+        <ColumnInfo Id="Urun" Index="1" />
+        <ColumnInfo Id="Stok" Index="2" />
+      </Columns>
+    </ListView>
+    <DetailView Id="Ana_Depo_Magaza_Transferleri_DetailView">
+      <Layout Id="Layout">
+        <LayoutGroup Id="Main">
+          <LayoutGroup Id="StokKaydı_Group" Direction="Vertical" RelativeSize="79.92831541218638">
+            <LayoutItem Id="StokKaydı" RelativeSize="100" />
+          </LayoutGroup>
+          <LayoutGroup Id="SimpleEditors">
+            <LayoutGroup Id="Ana_Depo_Magaza_Transferleri">
+              <LayoutGroup Id="Ana_Depo_Magaza_Transferleri_col1">
+                <LayoutItem Id="tt" ViewItem="tt" />
+              </LayoutGroup>
+              <LayoutGroup Id="Ana_Depo_Magaza_Transferleri_col2">
+                <LayoutItem Id="tt" Index="1" RelativeSize="50" Removed="True" />
+                <LayoutItem Id="Urun" Removed="True" />
+              </LayoutGroup>
+            </LayoutGroup>
+          </LayoutGroup>
+        </LayoutGroup>
+      </Layout>
+    </DetailView>
+    <ListView Id="MagazaUrunleri_ListView">
+      <Columns Id="Columns">
+        <ColumnInfo Id="MagazaAdı" Index="0" />
+      </Columns>
+    </ListView>
+  </Views>
+  <NavigationItems Id="NavigationItems">
+    <Items Id="Items">
+      <Item Id="@a6002d8d-2f34-409e-af8f-5baf494b0910">
+        <Items Id="Items">
+          <Item Id="Magazalar_Urun_Transferleri_ListView" ViewId="Magazalar_Urun_Transferleri_ListView" />
+        </Items>
+      </Item>
+    </Items>
+  </NavigationItems>
+</Application>

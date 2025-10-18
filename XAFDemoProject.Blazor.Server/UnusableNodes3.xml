@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Application>
+  <Views Id="Views">
+    <DetailView Id="StokHareketleri_DetailView">
+      <Layout Id="Layout">
+        <LayoutGroup Id="Main">
+          <LayoutGroup Id="SimpleEditors">
+            <LayoutGroup Id="StokHareketleri">
+              <LayoutGroup Id="StokHareketleri_col1">
+                <LayoutGroup Id="Item1">
+                  <LayoutItem Id="UrunKaydı" ViewItem="UrunKaydı" />
+                </LayoutGroup>
+              </LayoutGroup>
+              <LayoutGroup Id="StokHareketleri_col2">
+                <LayoutItem Id="UrunKaydı" RelativeSize="6.284658040665434" Index="0" Removed="True" />
+                <LayoutItem Id="Editor" RelativeSize="6.284658040665434" Removed="True" />
+                <LayoutItem Id="Magazaurunleri" ViewItem="Magazaurunleri" />
+              </LayoutGroup>
+            </LayoutGroup>
+          </LayoutGroup>
+        </LayoutGroup>
+      </Layout>
+    </DetailView>
+  </Views>
+</Application>

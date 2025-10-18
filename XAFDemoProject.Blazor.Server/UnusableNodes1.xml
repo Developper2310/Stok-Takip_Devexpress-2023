@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Application>
+  <Views Id="Views">
+    <DetailView Id="Urunler_DetailView">
+      <Items Id="Items">
+        <PropertyEditor Id="Marka" PropertyName="Marka.Marka" />
+      </Items>
+    </DetailView>
+  </Views>
+</Application>

@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Application>
+  <NavigationItems Id="NavigationItems">
+    <Items Id="Items">
+      <Item Id="@a6002d8d-2f34-409e-af8f-5baf494b0910">
+        <Items Id="Items">
+          <Item Id="Magazalar_Urun_Transferleri_ListView" ViewId="Magazalar_Urun_Transferleri_ListView" />
+        </Items>
+      </Item>
+    </Items>
+  </NavigationItems>
+</Application>
